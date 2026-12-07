@@ -49,10 +49,6 @@
     "file": "enc/4a78acfd83e51e91.enc",
     "type": "img"
   },
-  "董燕": {
-    "file": "enc/edd10da18d955c18.enc",
-    "type": "img"
-  },
   "张莹莹": {
     "file": "enc/ed1bf1c76e0f5d9d.enc",
     "type": "img"
@@ -67,10 +63,6 @@
   },
   "张美琦": {
     "file": "enc/2224572d43260c95.enc",
-    "type": "img"
-  },
-  "高俊英（王长虹）": {
-    "file": "enc/7440f25850878d94.enc",
     "type": "img"
   },
   "杨香杰": {
@@ -115,16 +107,6 @@
     "file": "enc/522ec2f008617d5f.enc",
     "type": "img"
   },
-  "彭博": [
-    {
-      "file": "enc/fcadf9049b96cb97.enc",
-      "type": "img"
-    },
-    {
-      "file": "enc/365a1d2e57f2db54.enc",
-      "type": "img"
-    }
-  ],
   "刘佳慧": {
     "file": "enc/90acd31fcbd9b057.enc",
     "type": "img"
@@ -199,16 +181,6 @@
     "file": "enc/7cf9f7bd35b5f6bd.enc",
     "type": "img"
   },
-  "刘梦迪": [
-    {
-      "file": "enc/b4d6325d66a209d2.enc",
-      "type": "img"
-    },
-    {
-      "file": "enc/ead5bf7ce2d2474b.enc",
-      "type": "img"
-    }
-  ],
   "王玉敏": [
     {
       "file": "enc/e8c42c37fb0c2b3f.enc",
