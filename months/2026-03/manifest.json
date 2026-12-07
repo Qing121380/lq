@@ -179,16 +179,6 @@
       "type": "img"
     }
   ],
-  "王湘然": [
-    {
-      "file": "enc/0e31951106b15ad9.enc",
-      "type": "img"
-    },
-    {
-      "file": "enc/89ecd5c1ae04e84d.enc",
-      "type": "img"
-    }
-  ],
   "魏萌萌": {
     "file": "enc/73216ea9ae5feee7.enc",
     "type": "img"
@@ -207,10 +197,6 @@
   },
   "张丽丽": {
     "file": "enc/0b0d12a4f5ffdf61.enc",
-    "type": "img"
-  },
-  "张新雨": {
-    "file": "enc/da5883ecbc680ff6.enc",
     "type": "img"
   }
 }
