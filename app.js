@@ -3,11 +3,19 @@
 //       左右滑动切换多张、iOS 原生分享面板保存（最可靠）、长按/下载兜底。
 const ITER = 100000;
 
+// 防缓存：页面加载时生成一次时间戳，后续所有数据请求都带上，
+// 并禁用浏览器缓存。这样下线/改数据后员工一刷新就能立刻看到，不必等 CDN 的 10 分钟缓存过期。
+const CACHE_BUST = Date.now();
+function freshFetch(url) {
+  const sep = url.includes('?') ? '&' : '?';
+  return fetch(url + sep + '_t=' + CACHE_BUST, { cache: 'no-store' });
+}
+
 let monthsCache = null;
 
 async function loadMonths() {
   if (monthsCache) return monthsCache;
-  const resp = await fetch('months.json');
+  const resp = await freshFetch('months.json');
   monthsCache = await resp.json();
   return monthsCache;
 }
@@ -354,7 +362,7 @@ async function doQuery() {
   btn.textContent = '查询中...';
 
   try {
-    const respM = await fetch(`months/${month}/manifest.json`);
+    const respM = await freshFetch(`months/${month}/manifest.json`);
     if (!respM.ok) throw new Error('该月份数据不存在');
     const m = await respM.json();
     const entry = m[name];
@@ -368,7 +376,7 @@ async function doQuery() {
 
     const items = [];
     for (const e of list) {
-      const resp = await fetch(`months/${month}/${e.file}`);
+      const resp = await freshFetch(`months/${month}/${e.file}`);
       if (!resp.ok) throw new Error('文件获取失败');
       const encData = await resp.arrayBuffer();
       let decrypted;
